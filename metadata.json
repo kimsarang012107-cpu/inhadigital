@@ -1,0 +1,6 @@
+{
+  "name": "InhaTC Market - 인하공전 재학생 전용 마켓",
+  "description": "인하공업전문대학 재학생 인증 기반 5분 퀵 캠퍼스 직거래 마켓플레이스",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
